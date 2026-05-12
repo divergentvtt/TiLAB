@@ -1,0 +1,16 @@
+Value	Footprint	Qty
+10uF	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder	2
+0.1uF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2
+20pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2
+1uF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	1
+LED	LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2
+USB_B_Mini	Connector_USB:USB_Mini-B_Lumberg_2486_01_Horizontal	1
+Male Bergstrip(01x04)	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	1
+Male Bergstrip(01x15)	Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical	2
+1K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	1
+330	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	1
+10K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2
+Push_Button	CEDT_2023_v1-1:B3F-10XX	2
+AMS1117-3.3	Package_TO_SOT_SMD:SOT-223-3_TabPin2	1
+STM32G070KBTx	Package_QFP:LQFP-32_7x7mm_P0.8mm	1
+8MHz Crystal	Crystal:Crystal_HC49-4H_Vertical	1

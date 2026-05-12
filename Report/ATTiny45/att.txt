@@ -1,0 +1,15 @@
+https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
+
+
+http://drazzy.com/package_drazzy.com_index.json
+
+
+https://raw.githubusercontent.com/sleemanj/optiboot/master/dists/package_gogo_diy_attiny_index.json
+
+
+3.79371111
+
+
+13.491304
+
+

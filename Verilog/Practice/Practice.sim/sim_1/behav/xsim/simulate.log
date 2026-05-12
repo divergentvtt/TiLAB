@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+a = 0  b = 0  cin = 0  res = 0
+a = 4  b = 1  cin = 1  res = 6
+a = 3  b = 5  cin = 1  res = 1
+a = 5  b = 2  cin = 1  res = 0
+a = 5  b = 6  cin = 1  res = 4
+a = 5  b = 4  cin = 1  res = 2

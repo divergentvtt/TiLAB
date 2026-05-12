@@ -1,0 +1,98 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1110-g18392a46)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 9;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_0000019b475cbb20 .scope module, "tb_lfsr" "tb_lfsr" 2 3;
+ .timescale -9 -9;
+v0000019b475c63c0_0 .var "clk", 0 0;
+v0000019b475c6460_0 .net "lfsr_out", 3 0, v0000019b475ca580_0;  1 drivers
+v0000019b475c6500_0 .var "reset", 0 0;
+S_0000019b475cbcb0 .scope module, "uut" "lfsr" 2 8, 3 1 0, S_0000019b475cbb20;
+ .timescale -9 -9;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "reset";
+    .port_info 2 /OUTPUT 4 "lfsr_out";
+L_0000019b475ca3f0 .functor XOR 1, L_0000019b47613bd0, L_0000019b476139f0, C4<0>, C4<0>;
+v0000019b475cb6b0_0 .net *"_ivl_1", 0 0, L_0000019b47613bd0;  1 drivers
+v0000019b475c69d0_0 .net *"_ivl_3", 0 0, L_0000019b476139f0;  1 drivers
+v0000019b475c6bf0_0 .net "clk", 0 0, v0000019b475c63c0_0;  1 drivers
+v0000019b475cdd60_0 .net "lfsr_feedback", 0 0, L_0000019b475ca3f0;  1 drivers
+v0000019b475ca580_0 .var "lfsr_out", 3 0;
+v0000019b475ca350_0 .var "lfsr_reg", 3 0;
+v0000019b475c6320_0 .net "reset", 0 0, v0000019b475c6500_0;  1 drivers
+E_0000019b476063e0 .event posedge, v0000019b475c6320_0, v0000019b475c6bf0_0;
+L_0000019b47613bd0 .part v0000019b475ca350_0, 3, 1;
+L_0000019b476139f0 .part v0000019b475ca350_0, 2, 1;
+    .scope S_0000019b475cbcb0;
+T_0 ;
+    %wait E_0000019b476063e0;
+    %load/vec4 v0000019b475c6320_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %pushi/vec4 1, 0, 4;
+    %assign/vec4 v0000019b475ca350_0, 0;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0000019b475ca350_0;
+    %parti/s 3, 0, 2;
+    %load/vec4 v0000019b475cdd60_0;
+    %concat/vec4; draw_concat_vec4
+    %assign/vec4 v0000019b475ca350_0, 0;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0;
+    .scope S_0000019b475cbcb0;
+T_1 ;
+    %wait E_0000019b476063e0;
+    %load/vec4 v0000019b475c6320_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_1.0, 8;
+    %pushi/vec4 1, 0, 4;
+    %assign/vec4 v0000019b475ca580_0, 0;
+    %jmp T_1.1;
+T_1.0 ;
+    %load/vec4 v0000019b475ca350_0;
+    %assign/vec4 v0000019b475ca580_0, 0;
+T_1.1 ;
+    %jmp T_1;
+    .thread T_1;
+    .scope S_0000019b475cbb20;
+T_2 ;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0000019b475c63c0_0, 0, 1;
+T_2.0 ;
+    %delay 5, 0;
+    %load/vec4 v0000019b475c63c0_0;
+    %inv;
+    %store/vec4 v0000019b475c63c0_0, 0, 1;
+    %jmp T_2.0;
+    %end;
+    .thread T_2;
+    .scope S_0000019b475cbb20;
+T_3 ;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0000019b475c6500_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0000019b475c6500_0, 0, 1;
+    %delay 100, 0;
+    %vpi_call 2 24 "$stop" {0 0 0};
+    %end;
+    .thread T_3;
+    .scope S_0000019b475cbb20;
+T_4 ;
+    %vpi_call 2 28 "$dumpfile", "lfsr.vcd" {0 0 0};
+    %vpi_call 2 29 "$dumpvars", 32'sb00000000000000000000000000000000, S_0000019b475cbb20 {0 0 0};
+    %end;
+    .thread T_4;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "lfsr_tb.v";
+    "./lfsr.v";

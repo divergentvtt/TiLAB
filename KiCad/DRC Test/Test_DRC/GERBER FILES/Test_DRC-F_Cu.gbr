@@ -1,0 +1,134 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,7.0.5*
+G04 #@! TF.CreationDate,2023-07-18T15:21:40+05:30*
+G04 #@! TF.ProjectId,Test_DRC,54657374-5f44-4524-932e-6b696361645f,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Copper,L1,Top*
+G04 #@! TF.FilePolarity,Positive*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 7.0.5) date 2023-07-18 15:21:40*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD10C,2.000000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD11C,1.600000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD12O,1.600000X1.600000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD13RoundRect,0.250000X-0.750000X0.600000X-0.750000X-0.600000X0.750000X-0.600000X0.750000X0.600000X0*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD14O,2.000000X1.700000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD15C,1.740000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD16RoundRect,0.250000X-0.620000X0.620000X-0.620000X-0.620000X0.620000X-0.620000X0.620000X0.620000X0*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD17R,1.800000X1.800000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD18C,1.800000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ComponentPad*
+%ADD19R,2.000000X2.000000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,ViaPad*
+%ADD20C,2.000000*%
+G04 #@! TD*
+G04 #@! TA.AperFunction,Conductor*
+%ADD21C,0.609600*%
+G04 #@! TD*
+G04 APERTURE END LIST*
+D10*
+G04 #@! TO.P,SW1,1,1*
+G04 #@! TO.N,VCC*
+X73914000Y-53920000D03*
+X67414000Y-53920000D03*
+G04 #@! TO.P,SW1,2,2*
+G04 #@! TO.N,Net-(BZ1--)*
+X73914000Y-58420000D03*
+X67414000Y-58420000D03*
+G04 #@! TD*
+D11*
+G04 #@! TO.P,R_led1,1*
+G04 #@! TO.N,VCC*
+X69342000Y-70358000D03*
+D12*
+G04 #@! TO.P,R_led1,2*
+G04 #@! TO.N,Net-(D1-A)*
+X76962000Y-70358000D03*
+G04 #@! TD*
+D13*
+G04 #@! TO.P,J2,1,Pin_1*
+G04 #@! TO.N,VCC*
+X104648000Y-65572000D03*
+D14*
+G04 #@! TO.P,J2,2,Pin_2*
+G04 #@! TO.N,GND*
+X104648000Y-68072000D03*
+G04 #@! TD*
+D15*
+G04 #@! TO.P,J1,2,Pin_2*
+G04 #@! TO.N,GND*
+X59436000Y-66802000D03*
+D16*
+G04 #@! TO.P,J1,1,Pin_1*
+G04 #@! TO.N,VCC*
+X59436000Y-64262000D03*
+G04 #@! TD*
+D17*
+G04 #@! TO.P,D2,1,K*
+G04 #@! TO.N,GND*
+X88646000Y-76962000D03*
+D18*
+G04 #@! TO.P,D2,2,A*
+G04 #@! TO.N,Net-(D2-A)*
+X86106000Y-76962000D03*
+G04 #@! TD*
+D10*
+G04 #@! TO.P,BZ1,2,+*
+G04 #@! TO.N,GND*
+X92710000Y-57912000D03*
+D19*
+G04 #@! TO.P,BZ1,1,-*
+G04 #@! TO.N,Net-(BZ1--)*
+X82710000Y-57912000D03*
+G04 #@! TD*
+D20*
+G04 #@! TO.N,GND*
+X66802000Y-67056000D03*
+X71628000Y-67056000D03*
+G04 #@! TD*
+D21*
+G04 #@! TO.N,GND*
+X71628000Y-67056000D02*
+X66802000Y-67056000D01*
+G04 #@! TD*
+M02*
